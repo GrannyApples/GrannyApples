@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi 👋
 
-<!--
-**GrannyApples/GrannyApples** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer currently studying **Data Engineering**, with a background in fullstack development.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 Studying data engineering
+* 💻 Experience with C# / .NET fullstack development
+* 🔄 Comfortable working across both **applications and data systems**
+* 🌱 Interested in building efficient, scalable data flows
+
+## What I do
+
+**Fullstack**
+
+* Build web applications with ASP.NET Core and React
+* Design and integrate REST APIs
+* Focus on clean architecture and maintainable systems
+
+**Data Engineering**
+
+* Work with data pipelines and data transformation
+* Structure and process data for efficient use
+* Handle API data integration and mapping
+* Focus on performance and scalability in data flows
+
+## Tech
+
+* C# / .NET
+* TypeScript / JavaScript
+* Python
+* SQL
+* React (Vite)
+* REST APIs
+
