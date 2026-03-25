@@ -1,35 +1,11 @@
 # Hi 👋
 
-I'm a developer currently studying **Data Engineering**, with a background in fullstack development.
+I'm a developer studying **Data Engineering** with a background in fullstack development.
 
-## About me
+I build web applications using C# / .NET and React, and work a lot with APIs and data integration.
 
-* 🎓 Studying data engineering
-* 💻 Experience with C# / .NET fullstack development
-* 🔄 Comfortable working across both **applications and data systems**
-* 🌱 Interested in building efficient, scalable data flows
+On the data side, I use Python (Pandas), SQL, and Power BI to process, structure, and visualize data.
 
-## What I do
+I enjoy working across both application development and data systems, focusing on scalable solutions and clean data flows.
 
-**Fullstack**
-
-* Build web applications with ASP.NET Core and React
-* Design and integrate REST APIs
-* Focus on clean architecture and maintainable systems
-
-**Data Engineering**
-
-* Work with data pipelines and data transformation
-* Structure and process data for efficient use
-* Handle API data integration and mapping
-* Focus on performance and scalability in data flows
-
-## Tech
-
-* C# / .NET
-* TypeScript / JavaScript
-* Python
-* SQL
-* React (Vite)
-* REST APIs
-
+* Tea > coffee
